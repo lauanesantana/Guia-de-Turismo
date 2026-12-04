@@ -1,30 +1,35 @@
-# ☁️ Cloud Dreams – Guia de Turismo
+# ☁️ Cloud Dreams — Guia de Turismo
 
-Aplicativo Android de **guia de turismo** desenvolvido em **Kotlin** para a disciplina de Desenvolvimento Mobile do curso de **Análise e Desenvolvimento de Sistemas – IFSP Campus Araraquara**.
-
-A ideia do app é ajudar o usuário a conhecer destinos de viagem pelo mundo de forma simples e visual, reunindo em um só lugar as informações principais de cada local e um jeito rápido de falar com a agência.
-
-> 🚧 Projeto em desenvolvimento: as funcionalidades podem mudar ao longo do semestre.
+Aplicativo Android em **Kotlin** que apresenta destinos de viagem e permite que o usuário entre em contato com a agência em um toque, por telefone, mapa ou e-mail.
 
 ---
 
 ## ✨ Funcionalidades
 
-- Menu de destinos de viagem com imagens
-- Detalhes de cada destino: pacote, hotel e telefone
-- Contato rápido por telefone, mapa e e-mail
+- Lista de destinos com imagens, montada com `ListView` e adapter customizado.
+- Tela de detalhes com pacote, hotel e telefone, com os dados passados entre telas via `Intent` extras.
+- Ações rápidas usando **Intents implícitas**:
+  - 📞 **Ligar:** `ACTION_DIAL`
+  - 🗺️ **Abrir no mapa:** `ACTION_VIEW` com URI `geo:`
+  - ✉️ **Enviar e-mail:** `ACTION_SENDTO` com assunto preenchido
 
----
+## 🛠️ Tecnologias
+
+- Kotlin
+- Android SDK: Activities, Intents explícitas e implícitas, `ListView`
+- Recursos de strings e layouts em XML
+- Android Studio + Gradle
 
 ## ▶️ Como executar
 
-1. Clone ou baixe este repositório.
-2. Abra a pasta do projeto no **Android Studio**.
-3. Aguarde o **Gradle Sync** terminar e rode o app em um emulador ou celular.
+1. Baixe o repositório e extraia o arquivo `GuiaTurismo.zip`.
+2. Abra a pasta extraída no **Android Studio**.
+3. Aguarde o **Gradle Sync** e rode o app em um emulador ou celular.
 
----
+## 📚 Contexto
+
+Projeto da disciplina de Desenvolvimento para Dispositivos Móveis, do curso de **ADS no IFSP Campus Araraquara**.
 
 ## 👩‍💻 Desenvolvido por
 
-**Lauane**
-Análise e Desenvolvimento de Sistemas – IFSP Campus Araraquara
+**Lauane Alves Santana** · [GitHub](https://github.com/lauanesantana)
