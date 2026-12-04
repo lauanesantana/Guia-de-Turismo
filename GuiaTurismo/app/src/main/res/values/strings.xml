@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">GuiaTurismo</string>
+
+
+    <string name="sobre_app">Bem-vindo ao Guia de Turismo! Escolha um destino abaixo para ver o pacote de viagem, o hotel, o telefone e como chegar.</string>
+    <string name="desenvolvedor">Desenvolvido por: Lauane Santana </string>
+
+    <string name="titulo_pacote">Pacote de viagem</string>
+    <string name="titulo_hotel">Hotel</string>
+    <string name="titulo_telefone">Telefone (toque para ligar)</string>
+    <string name="titulo_como_chegar">Como chegar</string>
+    <string name="btn_como_chegar">Como chegar</string>
+    <string name="btn_enviar_mensagem">Enviar mensagem</string>
+    <string name="email_contato">contato@ifsp.edu.br</string>
+    <string name="email_assunto">Dúvida sobre o pacote</string>
+    <string name="erro_app">Nenhum aplicativo encontrado para essa ação</string>
+
+    <string-array name="listDestinos">
+        <item>Itália</item>
+        <item>Espanha</item>
+        <item>Inglaterra</item>
+        <item>Egito</item>
+        <item>México</item>
+        <item>Japão</item>
+        <item>Irlanda</item>
+        <item>Noruega</item>
+        <item>Portugal</item>
+        <item>França</item>
+    </string-array>
+
+    <string-array name="pacotes">
+        <item>Roma e Florença – 8 dias, aéreo + hotel + café da manhã. A partir de R$ 9.800</item>
+        <item>Madri e Barcelona – 7 dias, aéreo + hotel + passeio pela Sagrada Família. A partir de R$ 8.900</item>
+        <item>Londres – 6 dias, aéreo + hotel + passe de metrô. A partir de R$ 10.200</item>
+        <item>Cairo e Gizé – 7 dias, aéreo + hotel + visita às Pirâmides. A partir de R$ 11.500</item>
+        <item>Cancún – 7 dias, aéreo + resort all inclusive. A partir de R$ 7.600</item>
+        <item>Tóquio e Kyoto – 10 dias, aéreo + hotel + Japan Rail Pass. A partir de R$ 15.900</item>
+        <item>Dublin – 6 dias, aéreo + hotel + tour pela cidade. A partir de R$ 9.400</item>
+        <item>Oslo e Fiordes – 8 dias, aéreo + hotel + cruzeiro nos fiordes. A partir de R$ 14.300</item>
+        <item>Lisboa e Porto – 8 dias, aéreo + hotel + café da manhã. A partir de R$ 7.900</item>
+        <item>Paris – 7 dias, aéreo + hotel + ingresso para a Torre Eiffel. A partir de R$ 10.800</item>
+    </string-array>
+
+    <string-array name="hoteis">
+        <item>Hotel Roma Centro ★★★★</item>
+        <item>Hotel Gran Vía Madrid ★★★★</item>
+        <item>London Bridge Hotel ★★★★</item>
+        <item>Nile View Hotel ★★★★</item>
+        <item>Cancún Beach Resort ★★★★★</item>
+        <item>Tokyo Shinjuku Hotel ★★★★</item>
+        <item>Dublin Temple Bar Hotel ★★★</item>
+        <item>Oslo Fjord Hotel ★★★★</item>
+        <item>Lisboa Alfama Hotel ★★★★</item>
+        <item>Hôtel Paris Montmartre ★★★★</item>
+    </string-array>
+
+    <string-array name="telefones">
+        <item>(16) 3333-0001</item>
+        <item>(16) 3333-0002</item>
+        <item>(16) 3333-0003</item>
+        <item>(16) 3333-0004</item>
+        <item>(16) 3333-0005</item>
+        <item>(16) 3333-0006</item>
+        <item>(16) 3333-0007</item>
+        <item>(16) 3333-0008</item>
+        <item>(16) 3333-0009</item>
+        <item>(16) 3333-0010</item>
+    </string-array>
+
+    <string-array name="como_chegar">
+        <item>Voo de São Paulo (GRU) até Roma (FCO), cerca de 12h. Do aeroporto, trem Leonardo Express até o centro.</item>
+        <item>Voo de São Paulo (GRU) até Madri (MAD), cerca de 10h. Trem rápido AVE até Barcelona.</item>
+        <item>Voo de São Paulo (GRU) até Londres (LHR), cerca de 11h30. Metrô Piccadilly Line até o centro.</item>
+        <item>Voo com conexão de São Paulo até o Cairo (CAI), cerca de 18h. Transfer incluso até o hotel.</item>
+        <item>Voo de São Paulo (GRU) até Cancún (CUN), cerca de 9h. Transfer incluso até o resort.</item>
+        <item>Voo com conexão de São Paulo até Tóquio (NRT), cerca de 25h. Trem Narita Express até o centro.</item>
+        <item>Voo com conexão de São Paulo até Dublin (DUB), cerca de 15h. Ônibus Airlink até o centro.</item>
+        <item>Voo com conexão de São Paulo até Oslo (OSL), cerca de 16h. Trem Flytoget até o centro.</item>
+        <item>Voo de São Paulo (GRU) até Lisboa (LIS), cerca de 10h. Metrô linha Vermelha até o centro.</item>
+        <item>Voo de São Paulo (GRU) até Paris (CDG), cerca de 11h. Trem RER B até o centro.</item>
+    </string-array>
+
+    <string-array name="mapas">
+        <item>Coliseu, Roma, Itália</item>
+        <item>Sagrada Família, Barcelona, Espanha</item>
+        <item>Big Ben, Londres, Inglaterra</item>
+        <item>Pirâmides de Gizé, Egito</item>
+        <item>Cancún, México</item>
+        <item>Shibuya, Tóquio, Japão</item>
+        <item>Temple Bar, Dublin, Irlanda</item>
+        <item>Oslo, Noruega</item>
+        <item>Torre de Belém, Lisboa, Portugal</item>
+        <item>Torre Eiffel, Paris, França</item>
+    </string-array>
+</resources>

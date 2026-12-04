@@ -13,6 +13,16 @@ Aplicativo Android em **Kotlin** que apresenta destinos de viagem e permite que 
   - 🗺️ **Abrir no mapa:** `ACTION_VIEW` com URI `geo:`
   - ✉️ **Enviar e-mail:** `ACTION_SENDTO` com assunto preenchido
 
+## 🗂️ Estrutura
+
+```
+GuiaTurismo/app/src/main/
+├── java/com/example/guiaturismo/
+│   ├── MainActivity.kt      # lista de destinos
+│   └── DetalhesActivity.kt  # detalhes + ações (ligar, mapa, e-mail)
+└── res/                     # layouts, imagens e strings
+```
+
 ## 🛠️ Tecnologias
 
 - Kotlin
@@ -22,8 +32,8 @@ Aplicativo Android em **Kotlin** que apresenta destinos de viagem e permite que 
 
 ## ▶️ Como executar
 
-1. Baixe o repositório e extraia o arquivo `GuiaTurismo.zip`.
-2. Abra a pasta extraída no **Android Studio**.
+1. Clone o repositório.
+2. Abra a pasta `GuiaTurismo` no **Android Studio**.
 3. Aguarde o **Gradle Sync** e rode o app em um emulador ou celular.
 
 ## 📚 Contexto
